@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Card 1",
+    "description": "Description for card 1",
+    "image": "https://via.placeholder.com/150/FF0000/FFFFFF?text=Kitten1"
+  },
+  {
+    "title": "Card 2",
+    "description": "Description for card 2",
+    "image": "https://via.placeholder.com/150/00FF00/FFFFFF?text=Kitten2"
+  },
+  {
+    "title": "Card 3",
+    "description": "Description for card 3",
+    "image": "https://via.placeholder.com/150/0000FF/FFFFFF?text=Kitten3"
+  },
+  {
+    "title": "Card 4",
+    "description": "Description for card 4",
+    "image": "https://via.placeholder.com/150/FFFF00/FFFFFF?text=Kitten4"
+  }
+]
